@@ -1,0 +1,7 @@
+# Text files: normalize to LF in the repository and in working trees
+* text=auto eol=lf
+
+# Binary assets: never touch line endings
+*.wav binary
+*.icns binary
+*.png binary

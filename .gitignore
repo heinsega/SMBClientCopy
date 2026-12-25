@@ -1,0 +1,11 @@
+# Build outputs
+build/
+dist/
+build.*/
+.DS_Store
+*.stale.*
+
+# Local editor / tooling
+.swiftpm/
+xcuserdata/
+*.xcuserstate
